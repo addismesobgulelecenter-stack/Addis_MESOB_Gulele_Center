@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Addis Mesob Gulele</title>
+<link rel="stylesheet" href="site.css">
+<style>
+
+body{
+   font-family: Arial, sans-serif;
+    background-image: url('Mesob.png');
+    background-attachment: fixed;
+    padding:30px;
+    background-size: cover;
+}
+
+.container{
+    max-width:800px;
+    padding:25px;
+    margin:auto;
+    border-radius:12px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color: white;
+}
+h3{
+    text-align:center;
+    margin-bottom:20px;
+    color: white;
+}
+
+li{
+    color: white;
+}
+h4{
+    color: white;
+}
+i{
+    color: white;
+}
+p{
+
+    margin-bottom: 20px;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  dth: 50%; /* Optional: set a width so centering is visible */
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    background:green;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+#result{
+    margin-top:20px;
+    padding:15px;
+    border-radius:8px;
+    background:#f7f7f7;
+}
+
+.success{
+    color:green;
+    font-weight:bold;
+}
+
+.error{
+    color:red;
+    font-weight:bold;
+}
+
+.warning{
+    color:orange;
+    font-weight:bold;
+}
+
+.info{
+    color:blue;
+    font-weight:bold;
+}
+
+.date-box{
+    display:flex;
+    gap:10px;
+}
+
+.date-box input{
+    flex:1;
+}
+
+.dropbtn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #ddd;}
+.dropdown-submenu a:hover {background-color: #ddd;}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {display: block;}
+.dropdown:hover .dropdown-submenu {display: block;}
+.dropdown-submenu:hover .dropdown-menu {display: block;}
+
+/* Change the background color of the dropdown button when the dropdown content is shown */
+.dropdown:hover .dropbtn {background-color: #3e8e41;}
+
+.dropdown-submenu {
+  display: none;
+  position: relative;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-submenu .dropdown-menu {
+   display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+   top: 0;
+  left: 100%;
+  margin-top: -1px;
+}
+
+table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #f4f4f4;
+    }
+    th, td {
+      border: 1px solid #cccccc;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      text-align: center;
+      background-color: #f4f4f4;
+    }
+
+</style>
+</head>
+
+<body>
+    <section id="top"></section>
+   <div class="dropdown">
+  <button class="dropbtn">የስራ ክፍሎች</button>
+  <div class="dropdown-content">
+
+     <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="Home.html">HOME <span class="caret"></span></a>
+      </li>
+    
+    <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">አሽከርካሪ ተሽከርካሪ ባለስልጣን <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="aa.html">መንጃ ፍቃድ እድሳት</a></li>
+          <li><a tabindex="-1" href="ab.html">ቦሎ እድሳት</a></li>
+          <li><a tabindex="-1" href="ac.html">መንጃ ፍቃድ ኢንተርናሽናል ለማድረግ</a></li>
+        </ul>
+      </li>
+
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የሲቪል ምዝገባና ነዋሪዎች አገልግሎት ኤጀንሲ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="bb.html">የነዋሪነት መታወቂያ እርማት እድሳት አገልግሎት</a></li>
+          <li><a tabindex="-1" href="bc.html">የልደት ምዝገባ አገልግሎት</a></li>
+          <li><a tabindex="-1" href="bd.html">ወሳኝ ኩነት ማረጋገጥ</a></li>
+          <li><a tabindex="-1" href="be.html">የፍቺ ምዝገባ</a></li>
+          <li><a tabindex="-1" href="bf.html">ያላገባ እድሳት አገልግሎት  </a></li>
+          <li><a tabindex="-1" href="bg.html">የሞት ምዝገባ አገልግሎት</a></li>
+          <li><a tabindex="-1" href="bh.html">ያላገባ ማስረጃ አገልግሎት </a></li>
+        </ul>
+      </li>
+
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">ቤቶች ልማትና አስተዳደር ቢሮ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ca.html">አከራይ ተከራይ ዉል</a></li>
+        </ul>
+      </li>
+
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የገቢዎች ቢሮ<span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="da.html">የግለሰብ ግብር ከፋይ መለያ ቁጥር</a></li>
+          <li><a tabindex="-1" href="db.html">የሰራተኛ ግብር ከፋይ መለያ ቁጥር</a></li>
+          <li><a tabindex="-1" href="dc.html">የተማሪ ግብር ከፋይ መለያ ቁጥር</a></li>
+          <li><a tabindex="-1" href="dd.html">የሽርክና ግብር ከፋይ መለያ ቁጥር</a></li>
+          <li><a tabindex="-1" href="de.html">የንግድ ግብር ከፋይ መለያ ቁጥር</a></li>
+          <li><a tabindex="-1" href="df.html">የአሽከርካሪ ግብር ከፋይ መለያ ቁጥር</a></li>
+        </ul>
+      </li>
+
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የንግድ ቢሮ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ea.html">የግለሰብ ቅድመ አካውንት ማፅደቅ</a></li>
+          <li><a tabindex="-1" href="eb.html">የማህበራት ቅድመ አካውንት ማፅደቅ </a></li>
+          <li><a tabindex="-1" href="ec.html">የንግድ ማህበራት የንግድ ድርጅት ስም ማስመዝገብ</a></li>
+          <li><a tabindex="-1" href="ed.html">የንግድ ማህበራት የንግድ ድርጅት ስም ማሻሻል </a></li>
+          <li><a tabindex="-1" href="ee.html">የግለሰብ ነጋዴና የንግድ ማህበራት የንግድ ምዝገባ ምስክር ወረቀት መስጠት</a></li>
+          <li><a tabindex="-1" href="ef.html">የንግድ ምዝገባ የምስክር ወረቀት ማሻሻል </a></li>
+          <li><a tabindex="-1" href="eg.html">ምትክ የንግድ ምዝገባ የምስክር ወረቀት መስጠት </a></li>
+          <li><a tabindex="-1" href="eh.html">የንግድ ምዝገባ ስረዛ አገልግሎት መስጠት </a></li>
+          <li><a tabindex="-1" href="ei.html">ለግለሰብ ነጋዴና ለንግድ ማህበራት የንግድ ሥራ ፈቃድ ምስክር ወረቀት መሰጠት</a></li>
+          <li><a tabindex="-1" href="ej.html">የንግድ ሥራ ፈቃድ የምስክር ወረቀት ማሻሻል </a></li>
+          <li><a tabindex="-1" href="ek.html">የንግድ ሥራ ፈቃድ የምስክር ወረቀት እድሳት አገልግሎት መስጠት </a></li>
+          <li><a tabindex="-1" href="el.html">ምትክ የንግድ ሥራ ፈቃድ የምስክር ወረቀት መስጠት </a></li>
+          <li><a tabindex="-1" href="em.html">የንግድ ሥራ ፈቃድ የምስክር ወረቀት ስረዛ አገልግሎት መስጠት </a></li>
+          <li><a tabindex="-1" href="en.html">የንግድ ስም ምዝገባ ምስክር ወረቀት መስጠት </a></li>
+          <li><a tabindex="-1" href="eo.html">ምትክ የንግድ ስም ምስክር ወረቀት መስጠት </a></li>
+          <li><a tabindex="-1" href="ep.html">የንግድ ስም ምስክር ወረቀት ማሻሻል </a></li>
+        </ul>
+      </li>
+  
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">ግንባታ ፍቃድና ቁጥጥር ባለስልጣን <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ga.html">አዲስ ግንባታ ፈቃድ መስጠት</a></li>
+          <li><a tabindex="-1" href="gb.html">ዲጂታል ማስታወቂያ ፈቃድ አገልግሎት </a></li>
+          <li><a tabindex="-1" href="gc.html">ፕላን ስምምነት መረጃ መስጠት አገልግሎት </a></li>
+        </ul>
+      </li>
+       <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የትራፊክ ማኔጅመንት ባለስልጣን  <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ha.html">የተሃድሶ ስልጠና የሚወስዱ አሽከርካሪዎችን ማስተላለፍ</a></li>
+          <li><a tabindex="-1" href="hb.html">የትራፊክ ደንብ ተላላፊዎች የአሽከርካሪነት ብቃት ማረጋገጫ ሪከርድ ማጣራት አገልግሎት </a></li>
+          <li><a tabindex="-1" href="hc.html">ለመንጃ ፈቃድ ወይም ለአሽከርካሪነት ብቃት ማረጋገጫ እድሳት ከአደጋ ነፃ መረጃ መስጠት</a></li>
+        </ul>
+      </li>
+      <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የኢትዮጲያ ፖስታ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ia.html">መንገድ ፈንድ </a></li>
+          <li><a tabindex="-1" href="ib.html">ብሔራዊ መታወቂያ ቀጠሮ ለማስያዝ  </a></li>
+          <li><a tabindex="-1" href="ic.html">ብሔራዊ መታወቂያ ድጋሚ ህትመት   </a></li>
+          <li><a tabindex="-1" href="id.html">የዉል ጽህፈት አገልግሎት  </a></li>
+        </ul>
+      </li>
+      <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">ፕላንና ልማት ቢሮ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ja.html">የፕላን ማብራሪያ አስተያየት መስጠት</a></li>
+          <li><a tabindex="-1" href="jb.html">የውስጥ ለውስጥ መንገድ ጥናት </a></li>
+          <li><a tabindex="-1" href="jc.html">የፕላን መረጃዎችን ማሰራጨት </a></li>
+        </ul>
+      </li>
+      <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">ብሔራዊ መታወቂያ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ka.html">የፋይዳ መታወቂያ ምዝገባ</a></li>
+          <li><a tabindex="-1" href="kb.html">የፋይዳ መታወቂያ ማስተካከያ </a></li>
+        </ul>
+      </li>
+      <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የስራና ክህሎት ቢሮ <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="la.html">የመረጃ ምክርና ግንዛቤ አገልግሎት መስጠት</a></li>
+          <li><a tabindex="-1" href="lb.html">ስራ ፈላጊዎችን እና ኢንተርፕራይዞችን መመዝገብ </a></li>
+        </ul>
+      </li>
+      <li class="dropdown-submenu">
+        <a class="test" tabindex="-1" href="#">የኢትዮጵያ ኤሌክትሪክ አገልግሎት <span class="caret"></span></a>
+        <ul class="dropdown-menu">
+          <li><a tabindex="-1" href="ma.html">የካርድ አገልግሎት</a></li>
+        </ul>
+      </li>
+
+
+  </div>
+</div>
+
+ <div style="text-align: right;">
+  <a href="#botom"  style=" color: white; margin: 20px 20px;  border-radius: 3px; font-size: 18px; border: 2px solid #FFB6C1; background-color: green; font-weight: bold; padding: 8px 12px; text-decoration: none;"> ወደ መጨረሻ </a>
+</div>
+<div class="container">
+
+<h2>የአገልግሎት ክፍያ</h2>
+
+<h3>አሽከርካሪ ተሽከርካሪ ባለስልጣን</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ (መንጃ 
+ፈቃድ) እድሳት </td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 1000, ልዩ ክፍያ-የደብተር/ካርድ ብር 80</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የተሽከርካሪ አመታዊ ብቃት ማረጋገጫ ቦሎ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ የአገልግሎት ክፍያ ከኢት ሰሌዳ ውጪ እንደ ተሽከርካሪው ደረጃ 
+ከ700-2500, ልዩ ክፍያ-የማደስ ቀኑ ካለፈበት በየ 15 ቀን ብር 100 (አንድ መቶ) ቅጣት እንዲከፍል ይደረጋል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">በውጪ ሃገር የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ ምትክ የአዲስ አበባ የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 2000, ልዩ ክፍያ-ለውጭ ጉዳይ ሚኒስተርና ሰነዶች ማረጋገጫ የሚከፈል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ወደ ውጪ ሃገር ለሚሄዱ አሽከርካሪዎች የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ ትክክለኛነት ማረጋገጫ መስጠት (ኢንተርናሽናል)</td>
+      <td style="border: 1px solid #000; padding: 8px;">1500</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">በተበላሸ የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ ምትክ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">1500</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ለጠፋ ቦሎ ተለጣፊ ምትክ ለመስጠት ለፖሊስ መረጃ መጠየቅ</td>
+      <td style="border: 1px solid #000; padding: 8px;">700</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ለጠፋ ቦሎ ተለጣፊ ምትክ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2500</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ለተበላሸ ቦሎ ተለጣፊ ምትክ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2500</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የተሽከርካሪ ዕዳና ዕገዳ ማከናወን አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">5000</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የተሽከርካሪ እግድ ማንሳት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">5000</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የቀረጥ ነፃ ማንሳት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">5000</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h3>የሲቪል ምዝገባና ነዋሪዎች አገልግሎት ኤጀንሲ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th colspan="2"style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="6" style="border: 1px solid #000; padding: 8px;">የልደት ምዝገባና ማስረጃ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">60</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">150</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">750</td>
+  </tr>
+
+   <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">200</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+
+    
+    <tr>
+      <td rowspan="6" style="border: 1px solid #000; padding: 8px;">የፍቺ ምዝገባና ማስረጃ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">120</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">650</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">200</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+
+   <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">250</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1200</td>
+  </tr>
+  
+
+  <tr>
+      <td rowspan="6" style="border: 1px solid #000; padding: 8px;">የጉዲፈቻ ምዝገባና ማስረጃ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">92</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">120</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">750</td>
+  </tr>
+
+   <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">200</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+
+  <tr>
+      <td rowspan="6" style="border: 1px solid #000; padding: 8px;">የሞት ምዝገባና ማስረጃ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">60</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ወቅታዊ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">650</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">150</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዘገየ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+
+   <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ  ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">200</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጊዜ ገደብ ያለፈ ምዝገባ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1200</td>
+  </tr>
+
+  <tr>
+      <td rowspan="4" style="border: 1px solid #000; padding: 8px;">የልደት ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የልደት  ምዝገባ ማስረጃ እድሳት፣ ግልባጭ፣ እርማት ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">100</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የልደት  ምዝገባ ማስረጃ እድሳት፣ ግልባጭ፣ እርማት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ምስክር ወረቀት ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">60</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ምስክር ወረቀት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+
+  <tr>
+      <td rowspan="4" style="border: 1px solid #000; padding: 8px;">የጋብቻ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የጋብቻ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ፣ እርማት ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">150</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የጋብቻ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ፣ እርማት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1050</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ምስክር ወረቀት ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">120</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ምስክር ወረቀት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1200</td>
+  </tr>
+
+  <tr>
+      <td rowspan="4" style="border: 1px solid #000; padding: 8px;">የፍቺ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">እርማትና እድሳት ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">150</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">እርማትና እድሳት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">120</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+
+  <tr>
+      <td rowspan="4" style="border: 1px solid #000; padding: 8px;">የሞት ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">እርማትና እድሳት ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">150</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">እርማትና እድሳት ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">330</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">60</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ምትክ ለውጭ ሀገር ዜጋ</td>
+    <td style="border: 1px solid #000; padding: 8px;">330</td>
+  </tr>
+
+   <tr>
+      <td rowspan="2" style="border: 1px solid #000; padding: 8px;">የጉዲፈቻ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የጉድፈቻ ምዝገባ ማስረጃ እድሳት፣ ግልባጭ እና እርማት</td>
+      <td style="border: 1px solid #000; padding: 8px;">150</td>
+    </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለምትክ ምስክር ወረቀት</td>
+    <td style="border: 1px solid #000; padding: 8px;">60</td>
+  </tr>
+
+  <tr>
+      <td rowspan="10" style="border: 1px solid #000; padding: 8px;">የወሳኝ ኩነት ምዝገባ ማስረጃ ማረጋገጥ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ልደት ማረጋገጥ ለኢትዮጵያውያን</td>
+      <td style="border: 1px solid #000; padding: 8px;">100</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ጋብቻ ማስረጃ ማረጋገጥ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">150</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ጉዲፈቻ ማስረጃ ማረጋገጥ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">100</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሞት ማስረጃ ማረጋገጥ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">100</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ፍቺ ማረጋገጥ ለኢትዮጵያውያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">150</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ልደት ማስረጃ ማረጋገጥ ለውጭ ዜጎች</td>
+    <td style="border: 1px solid #000; padding: 8px;">600</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ጋብቻ ማስረጃ ማረጋገጥ ሁለቱም የውጭ ዜጎች ከሆኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1050</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ጋብቻ ማስረጃ ማረጋገጥ ከሁለቱ አንዱ ኢትዮያጵዊ ከሆነ</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሞት ማስረጃ ማረጋገጥ ለውጭ ዜጎች</td>
+    <td style="border: 1px solid #000; padding: 8px;">330</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ፍቺ ማረጋገጥ ለውጭ ዜጎች</td>
+    <td style="border: 1px solid #000; padding: 8px;">900</td>
+  </tr>
+
+<tr>
+      <td  style="border: 1px solid #000; padding: 8px;"> የያላገባ ማስረጃ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ</td>
+      <td style="border: 1px solid #000; padding: 8px;">200</td>
+    </tr>
+
+<tr>
+      <td rowspan="2" style="border: 1px solid #000; padding: 8px;">ያላገባ ማስረጃ የማመሳከር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ</td>
+      <td style="border: 1px solid #000; padding: 8px;">250</td>
+    </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለትዉልደ ኢትዮጵያዉያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">400</td>
+  </tr>
+
+<tr>
+      <td  style="border: 1px solid #000; padding: 8px;"> የነዋሪነት መታወቂያ የማመሳከር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ</td>
+      <td style="border: 1px solid #000; padding: 8px;">100</td>
+    </tr>
+
+<tr>
+      <td  style="border: 1px solid #000; padding: 8px;">የነዋሪነት መታወቂያ እርማት፣ እድሳትና ግልባጭ/ምትክ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ</td>
+      <td style="border: 1px solid #000; padding: 8px;">150</td>
+    </tr>
+
+<tr>
+      <td rowspan="2" style="border: 1px solid #000; padding: 8px;">ያላገባ ማስረጃ እርማት ፣እድሳት እና ግልባጭ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ለእርማት ፤እድሳት ፤እና ግልባጭ</td>
+      <td style="border: 1px solid #000; padding: 8px;">250</td>
+    </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለትዉልደ ኢትዮጵያዉያን</td>
+    <td style="border: 1px solid #000; padding: 8px;">400</td>
+  </tr>
+
+  </tbody>
+</table>
+
+  <h3>ቤቶች ልማትና አስተዳደር ቢሮ</h3>
+
+  
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የአከራይ ተከራይ የምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">250</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የአከራይ ተከራይ ውል ማደስ ወይም ማቋረጥ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">200</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">በኪራይ ቤት ለተመደበላቸው አዲስ ውል የማዋዋል አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የመኖሪያ ቤት ኪራይ ውል በመውሰድ ለቤቱ በተተመነ የኪራይ ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የቤት ቅይይር ጥያቄን ምላሽ የመስጠት አገልግሎት </td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ለተነሺዎች ምትክ ቤት የመመደብ አገልግሎት </td>
+      <td style="border: 1px solid #000; padding: 8px;">በሽያጭ ለተመደበ የጋራ መኖሪያ ቤት መደበኛ ክፍያ እዲከፈል ማድረግ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">አምስት አመት የሞላቸዉ የጋራ መኖሪያ ቤቶች ማስረጃ የመስጠት 
+አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+<tr>
+      <td style="border: 1px solid #000; padding: 8px;">የዉሃና የመብራት ማስገባት የፍቃድ አገልሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr> 
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የመንግስት ቤት የኪራይ ውል ማደስ ወይም ማቋረጥ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ለውል እድሳት የኪራይ ዉል እድሳት ያላደረጉ ተከራዮች ከጥር 1 ጀምሮ እስከ ሰኔ 30 ድረስ የእያንዳንዱን ወር ለመኖሪያ  ኪራይ 5 ፐርሰንት ለንግድ ቤት ኪራይ 10 ፐርሰንት በወርሃዊ ክፍያዉ ላይ ቅጣት የከፍላሉ </td>
+    </tr> 
+<tr>
+      <td style="border: 1px solid #000; padding: 8px;">የቤት እድሳትና ጥገና ጥያቄ አገልግሎት </td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የመንግስት ቤት አገልግሎት ለውጥ ስለማድረግ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+<tr>
+      <td style="border: 1px solid #000; padding: 8px;">የመንግስት መኖሪያ እና ንግድ ቤትን ስለማካፈል</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr> 
+    
+  </tbody>
+</table>
+<p>  <p>
+<table>
+  <thead>
+    <tr>
+      <th colspan="2"style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+   
+   <tr>
+      <td rowspan="13" style="border: 1px solid #000; padding: 8px;">የስም ዝውውር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መኖሪያ ቤት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት መደብ ደረጃ 1</td>
+    <td style="border: 1px solid #000; padding: 8px;">3500</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት መደብ ደረጃ 2</td>
+    <td style="border: 1px solid #000; padding: 8px;">2500</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት መደብ ደረጃ 3</td>
+    <td style="border: 1px solid #000; padding: 8px;">1500</td>
+  </tr> 
+
+<tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት በረንዳ  ደረጃ 1</td>
+    <td style="border: 1px solid #000; padding: 8px;">3500</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት በረንዳ  ደረጃ 2</td>
+    <td style="border: 1px solid #000; padding: 8px;">2500</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት በረንዳ  ደረጃ 3</td>
+    <td style="border: 1px solid #000; padding: 8px;">1500</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">5000</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">7000</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">9000</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">11000</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">13000</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ለንግድ ቤት</td>
+    <td style="border: 1px solid #000; padding: 8px;">15000</td>
+  </tr> 
+
+  </tbody>
+</table>
+
+<h3>በአዲስ አበባ ከተማ አስተዳደር ገቢዎች ባለስልጣን</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የታክስ ከፋዮች ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የኢ-ፋይሊንግ እና ኢ-ፔይመንት የይለፍ ቃል ለመውሰድ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>የንግድ ቢሮ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የግለሰብ ቅድመ አካውንት ማፅደቅ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የማህበራት ቅድመ አካውንት ማፅደቅ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ማህበራት የንግድ ድርጅት ስም ማስመዝገብ</td>
+      <td style="border: 1px solid #000; padding: 8px;">27</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ማህበራት የንግድ ድርጅት ስም ማሻሻል</td>
+      <td style="border: 1px solid #000; padding: 8px;">27</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የግለሰብ ነጋዴና የንግድ ማህበራት የንግድ ምዝገባ ምስክር ወረቀት 
+መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">102</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ምዝገባ የምስክር ወረቀት ማሻሻል</td>
+      <td style="border: 1px solid #000; padding: 8px;">82</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ምትክ የንግድ ምዝገባ የምስክር ወረቀት</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ምዝገባ ስረዛ</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የግለሰብ ነጋዴና የንግድ ማህበራት የንግድ ሥራ ፈቃድ ምስክር ወረቀት 
+መሰጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">102</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ሥራ ፈቃድ የምስክር ወረቀት ማደስ</td>
+      <td style="border: 1px solid #000; padding: 8px;">102</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ሥራ ፈቃድ የምስክር ወረቀት ማሻሻል</td>
+      <td style="border: 1px solid #000; padding: 8px;">82</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ምትክ የንግድ ሥራ ፈቃድ የምስክር ወረቀት መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ሥራ ፈቃድ የምስክር ወረቀት መሰረዝ</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ስም ምዝገባ ምስክር ወረቀት ማውጣት</td>
+      <td style="border: 1px solid #000; padding: 8px;">127</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ምትክ የንግድ ስም ምስክር ወረቀት መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ስም ምስክር ወረቀት ማሻሻል</td>
+      <td style="border: 1px solid #000; padding: 8px;">82</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የንግድ ስም ምስክር ወረቀት መሰረዝ</td>
+      <td style="border: 1px solid #000; padding: 8px;">52</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>ኢትዮ ፖስታ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th colspan="2"style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+   
+   <tr>
+      <td rowspan="14" style="border: 1px solid #000; padding: 8px;">የጽህፈት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ዉክልና</td>
+      <td style="border: 1px solid #000; padding: 8px;">350</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሽያጭ</td>
+    <td style="border: 1px solid #000; padding: 8px;">550</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የዉል ማፍረሻ</td>
+    <td style="border: 1px solid #000; padding: 8px;">460</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">መመስረቻ ጽሁፍ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1955</td>
+  </tr> 
+
+<tr>
+    <td style="border: 1px solid #000; padding: 8px;">ኪራይ</td>
+    <td style="border: 1px solid #000; padding: 8px;">500</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ብድር</td>
+    <td style="border: 1px solid #000; padding: 8px;">650</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ስጦታ</td>
+    <td style="border: 1px solid #000; padding: 8px;">550</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ኑዛዜ</td>
+    <td style="border: 1px solid #000; padding: 8px;">575</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የቤት ኪራይ ኮንትራት ማሻሻያ</td>
+    <td style="border: 1px solid #000; padding: 8px;">690</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">መግለጫ</td>
+    <td style="border: 1px solid #000; padding: 8px;">644</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ካፒታል ማሳደግያ ቃለ ጉባኤ</td>
+    <td style="border: 1px solid #000; padding: 8px;">805</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">መሀላ</td>
+    <td style="border: 1px solid #000; padding: 8px;">460</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">አጭር ቃለ ጉባኤ</td>
+    <td style="border: 1px solid #000; padding: 8px;">460</td>
+  </tr> 
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ኖርማል ሚኒት</td>
+    <td style="border: 1px solid #000; padding: 8px;">575</td>
+  </tr> 
+ 
+ <tr>
+      <td rowspan="20" style="border: 1px solid #000; padding: 8px;">የመንገድ ፈንድ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">አዉቶሞቢሎችና የህዝብ ማመላለሻ እስከ 5 መቀመጫ ያላቸዉ</td>
+      <td style="border: 1px solid #000; padding: 8px;">125</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">አዉቶሞቢሎችና የህዝብ ማመላለሻ ከ 6 እስከ 13 መቀመጫ ያላቸዉ</td>
+    <td style="border: 1px solid #000; padding: 8px;">150</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">አዉቶሞቢሎችና የህዝብ ማመላለሻ ከ 14 እስከ 29 መቀመጫ ያላቸዉ</td>
+    <td style="border: 1px solid #000; padding: 8px;">200</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">አዉቶሞቢሎችና የህዝብ ማመላለሻ ከ 30 እስከ 44 መቀመጫ ያላቸዉ</td>
+    <td style="border: 1px solid #000; padding: 8px;">250</td>
+  </tr> 
+
+<tr>
+    <td style="border: 1px solid #000; padding: 8px;">አዉቶሞቢሎችና የህዝብ ማመላለሻ ከ 44 በላይ መቀመጫ ያላቸዉ</td>
+    <td style="border: 1px solid #000; padding: 8px;">800</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች እስከ 15 ኩንታል የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">300</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች ከ 16 እስከ 35 ኩንታል የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">550</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች ከ 36 እስከ 70 ኩንታል የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1000</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች ከ 71 እስከ 120 ኩንታል የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1500</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች ከ 121 እስከ 180 ኩንታል የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">2000</td>
+  </tr> 
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የደረቅ ጭነት ማመላለሻዎች ከ 180 ኩንታል በላይ የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">2500</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የፈሳሽ ጭነት ማመላለሻዎች እስከ 10,000 ሊትር የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">750</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የፈሳሽ ጭነት ማመላለሻዎች ከ 10,001 እስከ 13,000 ሊትር የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1250</td>
+  </tr> 
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የፈሳሽ ጭነት ማመላለሻዎች ከ 13,001 እስከ 14,000 ሊትር የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1500</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">የፈሳሽ ጭነት ማመላለሻዎች ከ 14,000 ሊትር በላይ የሚጭኑ</td>
+    <td style="border: 1px solid #000; padding: 8px;">2000</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሞተር ሳይክሎች</td>
+    <td style="border: 1px solid #000; padding: 8px;">50</td>
+  </tr> 
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሌሎች ልዩ ተንቀሳቃሽ መሳሪያዎች ወይም ከመንገድ ዉጭ የሚንቀሳቀሱ ተሽከርካሪዎች (አንቡላንስ ፡ እሳት አደጋ ፡ ክሬን ፡ ሎደር ፡ ግሊደር)</td>
+    <td style="border: 1px solid #000; padding: 8px;">300</td> 
+  </tr>
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሌሎች እስከ 5 መቀመጫ እና 7 ኩንታል የሚጭኑ (ድርብ ተግባር)</td>
+    <td style="border: 1px solid #000; padding: 8px;">300</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሌሎች ልዩ ጎታች ሆኖ ሲንግል አክሰል (1-1)</td>
+    <td style="border: 1px solid #000; padding: 8px;">1500</td>
+  </tr> 
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ሌሎች ልዩ ጎታች ሆኖ ደብል አክሰል (1-2)</td>
+    <td style="border: 1px solid #000; padding: 8px;">2000</td>
+  </tr>
+
+  <tr>
+      <td rowspan="4" style="border: 1px solid #000; padding: 8px;">የብሄራዊ መታወቂያ ህትመት ቀጠሮ ማስያዣ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ</td>
+      <td style="border: 1px solid #000; padding: 8px;">343</td>
+    </tr>
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ፕሪሚየም</td>
+    <td style="border: 1px solid #000; padding: 8px;">625</td>
+  </tr>
+    
+    <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ቪአይፒ ፕሪሚየም</td>
+    <td style="border: 1px solid #000; padding: 8px;">850</td>
+  </tr>
+
+  <tr>
+    <td style="border: 1px solid #000; padding: 8px;">ቪአይፒ</td>
+    <td style="border: 1px solid #000; padding: 8px;">1000</td>
+  </tr> 
+
+  </tbody>
+</table>
+
+<h3>የሰነዶች ማረጋገጫ አገልግሎት</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ጠቅላላ ዉክልና</td>
+      <td style="border: 1px solid #000; padding: 8px;">355.25</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የጠበቃ ዉክልና</td>
+      <td style="border: 1px solid #000; padding: 8px;">355.25</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የቤተሰብ ዉክልና</td>
+      <td style="border: 1px solid #000; padding: 8px;">355.25</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የመኪና ሽያጭ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የመኪና ግምት 2% እና 2100 ብር</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ቤት ሽያጭ</td>
+      <td style="border: 1px solid #000; padding: 8px;">2015</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ቤት ስጦታ</td>
+      <td style="border: 1px solid #000; padding: 8px;">2015</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የብድር ዉል በመያዣ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የብድሩ 1% እና 945 ብር</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የብድር ዉል ያለመያዣ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የብድሩ 1% እና 945 ብር</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የኪራይ ዉል</td>
+      <td style="border: 1px solid #000; padding: 8px;">ከ 600 ጀምሮ የኪራይ መጠኑን በ 0.05 በማባዛት</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የቅጥር ዉል</td>
+      <td style="border: 1px solid #000; padding: 8px;">945</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የትርጉም ስራ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">215</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የዉጭ ጉዳይ ሰነድ ማረጋገጥ</td>
+      <td style="border: 1px solid #000; padding: 8px;">215</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ኑዛዜ</td>
+      <td style="border: 1px solid #000; padding: 8px;">320</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ዉል መሻር</td>
+      <td style="border: 1px solid #000; padding: 8px;">321</td>
+    </tr>
+    <tr>
+      <td colspan="2" style="border: 1px solid #000; padding: 8px; text-align: center;">ለዉጭ ሀገር ዜጎች ሁሉም የሰነዶች ማረጋገጫ ተቋም አገልግሎቶች ክፍያ እጥፍ ነዉ</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>የመሬት ይዞታ ምዝገባ እና መረጃ ኤጀንሲ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;"> የቋሚ ንብረት እዳ መያዣ/ዋስትና ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የቋሚ ንብረት እዳ ስረዛ ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የቁራሽ መሬት ይዞታ የፍትህ ተቋማት/የፍርድ ቤት ዕግድ ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የቁራሽ መሬት ይዞታ የፍትህ ተቋማት/የፍርድ ቤት ዕግድ ስረዛ ምዝገባ 
+አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የቋሚ ንብረት እዳ ምዝገባ ዕድሳት ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የሪል እስቴት፣ የማህበራት የጋራ ህንፃ እና የግል አልሚ የጋራ ህንጻ የተናጠል 
+ሰርተፍኬት/ካርታ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">በአንድ ተናጥል ካርታ ብር 2900 + የምህንድስና ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የሪል እስቴት፤የማህበራት የጋራ ህንጻ እና የግል አልሚ የስመ-ንብረት የስም 
+ዝውውር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">በአንድ ተናጥል ካርታ ብር 2900 + የምህንድስና ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የግል አልሚ የጋራ ህንጻ (Mixed Use) </td>
+      <td style="border: 1px solid #000; padding: 8px;">በአንድ ተናጥል ካርታ ብር 2900</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የጋራ ህንጻ/የማህበር፡- የስመ-ንብረት የስም ዝውውር አገልግሎት </td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 3500 ብር + የምህንድስና ወጪ + የዕግድ ካለ ብር 2900, ልዩ ክፍያ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል, ለድርጅት የሆኑ ይዞታዎች ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ, የዋስትና ፈንድ 0.3 ከመቶ ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የሪል እስቴት የስመ-ንብረት የስም ዝውውር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 3500 ብር + የምህንድስና ወጪ + የዕግድ ካለ ብር 2900, ልዩ ክፍያ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል, ለድርጅት የሆኑ ይዞታዎች ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ, የዋስትና ፈንድ 0.3 ከመቶ ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የኮንዶሚኒየም የስመ-ንብረት የስም ዝውውር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 3500 ብር + የምህንድስና ወጪ + የዕግድ ካለ ብር 2900, ልዩ ክፍያ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል, ለድርጅት የሆኑ ይዞታዎች ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ, የዋስትና ፈንድ 0.3 ከመቶ ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የግል የጋራ ህንጻ አለሚ (Mixed Use)</td>
+      <td style="border: 1px solid #000; padding: 8px;">መደበኛ ክፍያ 3500 ብር + የምህንድስና ወጪ + የዕግድ ካለ ብር 2900, ልዩ ክፍያ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል, ለድርጅት የሆኑ ይዞታዎች ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ, የዋስትና ፈንድ 0.3 ከመቶ ክፍያ</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">  የካዳስተር መረጃ ቅጂ ኮፒ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የመጀመሪያ ገጽ 150 ሆነዉ ከ1 ገጽ ባለይ ከሆኑ ለእያንዳንዱ ገጽ 5 ብር</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>የመሬት ልማትና አስተዳደር ቢሮ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የባለቤትነት ስመ ንብረት ዝውውር አገልግሎት መስጠት/ ለአፓርትሜነት፣ 
+ኮንደሚንየም እና ሪል ስቴት የተነጥል ካርታ ስም ዝውውር አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ሰነድ ለማጣራት የተወሰነ አገልግሎት ክፍያ 1000 ብር, የመስክ ልኬት ካለ እና መስክ የተካሄደሄበት እንደ ቦታው ስፋት መጠን የሚከፈል አገልግሎት ክፍያ ይፈጸማል, ልዩ ክፍያ፡ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል፡፡ ከመኖሪያ ወጪ/ ድርጅት/ የሆኑ ይዞታዎች ካለይ የተቀመጠው ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ በጠቅላላ የስመ ንብረት ማዘወሪያ የሽያጩን 21 ከመቶ ይከፍላል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የሊዝ ይዞታ መብት ማስተላለፍ / ባዶ ቦታ ኢ ሰርትፍኬት ያለው /</td>
+      <td style="border: 1px solid #000; padding: 8px;"> ሰነድ ለማጣራት የተወሰነ አገልግሎት ክፍያ 1000 ብር, የመስክ ልኬት ካለ እና መስክ የተካሄደሄበት እንደ ቦታው ስፋት መጠን የሚከፈል አገልግሎት ክፍያ ይፈጸማል። ልዩ ክፍያ፡ የስመ ንብረት ዝውውር በሚፈጸምበት ወቅት የሚፈጸሙ ለመኖሪያ ቤት አሹራ የሽያጩን 4 ከመቶ እና ቴምበር ቀራጥ የሽያጩን 2 ከመቶ በጠቅላላ የሽያጩን 6 ይከፍላል፡፡ ከመኖሪያ ወጪ/ ድርጅት/ የሆኑ ይዞታዎች ካለይ የተቀመጠው ጠቅላላ ሽያጭ 6 ከመቶ እና የካፒታል ዕድገት ገቢ ግብር ከሽያጩ 15 ከመቶ በጠቅላላ የስመ ንብረት 
+ማዘወሪያ የሽያጩን 21 ከመቶ ይከፍላል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ዋስትና፣ ዕዳ እገዳ ምዝገባ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ሰነድ ለማጠራት መደበኛ 1000 ብር ክፍያ መስክ የሚያስወጣው ሥራ ከለ ብቻ የመሀንዲስ ክፍያ እንደ ቦታው ስፋት ልዩ ክፍያ የተመዘገበ ዋስትና ለመሰረዝ የሚከፈል 2500 ብር ይከፈላል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ዋስትና፣ዕዳ እገዳ ስረዛ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">ሰነድ ለማጠራት መደበኛ 1000 ብር ክፍያ መስክ የሚያስወጣው ሥራ ከለ ብቻ የመሀንዲስ ክፍያ እንደ ቦታው ስፋት ልዩ ክፍያ የተመዘገበ ዋስትና ለመሰረዝ የሚከፈል 2500 ብር ይከፈላል</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የሊዝ ውል አገልግሎት/ኢ ኮንትራት አገልግትሎት/</td>
+      <td style="border: 1px solid #000; padding: 8px;">ሰነድ ለማጠራት መደበኛ 1000 ብር ክፍያ መስክ የሚያስወጣው ሥራ ከለ ብቻ የመሀንዲስ ክፍያ እንደ ቦታው ስፋት ልዩ ክፍያ የተመዘገበ ዋስትና ለመሰረዝ የሚከፈል 2500 ብር ይከፈላል። የሊዝ ውዝፍ ክፍያ ያለቸው ከሆነ ዘግቶ መቅረብ አለባቸው</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>ፕላንና ልማት ቢሮ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የፕላን ማብራሪያ/አስተያየት መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የውስጥ ለውስጥ መንገድ ጥናት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የፕላን መረጃዎች ማሰራጨት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h3>ግንባታ ፍቃድና ቁጥጥር ባለስልጣን</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 50%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ፕላን ስምምነት መረጃ መስጠት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">5000</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">አዲስ ግንባታ ፈቃድ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የኘላን መገምገሚያ ክፍያ የፕሮጀክት ጥቅል ግምት የሚሰላው የሕንጻዎቹን 
+ጠቅላላ የወለል ስፋት በካሬ ሜትር የግንባታ ዋጋ በማባዛት ይሆናል:: የማጸደቂያ ክፍያ 10% የማስገምገሚያ ክፍያ ይሆናል፡፡</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ማሻሻያ ግንባታ ፈቃድ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የኘላን መገምገሚያ ክፍያ የፕሮጀክት ጥቅል ግምት የሚሰላው የሕንጻዎቹን 
+ጠቅላላ የወለል ስፋት በካሬ ሜትር የግንባታ ዋጋ በማባዛት ይሆናል:: የማጸደቂያ ክፍያ 10% የማስገምገሚያ ክፍያ ይሆናል፡፡</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የስም ለውጥና የአገልግሎትፈቃድ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የኘላን መገምገሚያ ክፍያ የፕሮጀክት ጥቅል ግምት የሚሰላው የሕንጻዎቹን 
+ጠቅላላ የወለል ስፋት በካሬ ሜትር የግንባታ ዋጋ በማባዛት ይሆናል:: የማጸደቂያ ክፍያ 10% የማስገምገሚያ ክፍያ ይሆናል፡፡</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የአስቢዩልት ፈቃድ አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የኘላን መገምገሚያ ክፍያ የፕሮጀክት ጥቅል ግምት የሚሰላው የሕንጻዎቹን 
+ጠቅላላ የወለል ስፋት በካሬ ሜትር የግንባታ ዋጋ በማባዛት ይሆናል:: የማጸደቂያ ክፍያ 10% የማስገምገሚያ ክፍያ ይሆናል፡፡</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የተፈቀዱ ፈቃዶችን በጂአይኤስ በማወራረስና በማደራጀት ለሚመለከተው ማስተላለፍ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የመሐንዲስ አገልግሎት እና የመጠቀሚያ ፈቃድ አገልግሎት ክፍያ(ፕሮጀክቱን ዋጋ 
+መሰረት በማድረግ)፤ ልዩ ክፍያ የመጠቀሚያ ፈቃድ ሳይኖራቸው አገልግሎት የሚሰጡ 100ሺ ብር ቅጣት። የመጠቀሚያ ፈቃድ ኖሯቸው አስከ አንድ ዓመት ያላሳደሱ ሃምሳ ሺ (50000) ብር ይቀጣሉ፡፡ የመጠቀሚያ ፈቃድ ኖሯቸው ከአንድ ዓመት በላይያላሳደሱ ሃምሳ ሺ (100000) ብር ይቀጣሉ፡፡ አገልግሎት ለውጥ ሲኖር መቶ ሺ (100000) ብር ይቀጣሉ፡፡</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የህንፃ መጠቀሚያና ኢንስፔክሽን ፈቃድ አገልግሎት የዲጂታል ማስታወቂያ ፈቃድ 
+አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የውጭ ማስተዋወቅ ስራ የአገልግሎት ክፍያ ለማስከፈል በወጣው ደንብ ቁትር 
+117/2003 እና ይህንኑ ደንቡ ለማሻሻል በወጣው ደንብ ቁጥር 134/2004 እና 
+ደንቡን ተከትሎ በተደረገውና ቢደረገው ማሻሻያ መሰረት ሚፈፀም ይሆናል</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h3>የትራፊክ ማኔጅመንት ባለስልጣን</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የተሃድሶ ስልጠና የሚወስዱ አሽከርካሪዎችን ማስተላለፍ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የጠፋ ሰሌዳ እና የአሽከርካሪነት ብቃት ማረጋገጫ /መንጃ ፈቃድ/  
+ወይም ለአሽከርካሪነት ብቃት ማረጋገጫ /መንጃ ፈቃድ/ እድሳት እድሳት 
+ከአደጋ ነፃ መረጃ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የትራፊክ ደንብ ተላላፊዎች የአሽከርካሪነት ብቃት ማረጋገጫ ሪከርድ 
+ማጣራት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">200</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ለውጪ ሃገር/ለኤምባሲ የአደጋ ረከርድ ማረጋገጫ መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">1000</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h3>የስራና ክህሎት ቢሮ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የመረጃ ምክርና ግንዛቤ አገልግሎት መስጠት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ስራ ፈላጊዎችን መመዝገብ </td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">በኢንተርፕራይዝ ማደራጀት እና ወደ ስራ የማስገባት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;"> የተደራሰጁ ኢንተርፕራይዞችን  ወደ ስራ ማስገባት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የፋይናንስ ድጋፍ እንዲያገኙ የማመቻቸት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የካፒታል ሊዝ ድጋፍ እንዲያገኙ ማመቻቸት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+  </tbody>
+</table>
+<h3>ብሔራዊ መታወቂያ</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የፋይዳ መታወቂያ ምዝገባ</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">የፋይዳ መታወቂያ ማስተካከያ</td>
+      <td style="border: 1px solid #000; padding: 8px;">100</td>
+    </tr>
+  </tbody>
+</table>
+  <h3>የኢትዮጵያ ኤሌክትሪክ አገልግሎት</h3>
+  <table>
+  <thead>
+    <tr>
+      <th style="width: 75%; border: 1px solid #000; padding: 8px;">የአገልግሎት አይነት</th>
+      <th style="width: 25%; border: 1px solid #000; padding: 8px;">ክፍያ (ብር)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="border: 1px solid #000; padding: 8px;">ካርድ መሙላት አገልግሎት</td>
+      <td style="border: 1px solid #000; padding: 8px;">የአገልግሎት ክፍያ የለውም</td>
+    </tr>
+  </tbody>
+</table>
+
+  
+
+</div>
+
+<div style="text-align: right;">
+  <a href="#top"  style=" color: white; margin: 20px 20px;  border-radius: 3px; font-size: 18px; border: 2px solid #FFB6C1; background-color: green; font-weight: bold; padding: 8px 12px; text-decoration: none;"> ወደ መጀመሪያ </a>
+</div>
+<section id="botom"></section>
+
+</body>
+</html>
